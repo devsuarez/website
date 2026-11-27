@@ -1,0 +1,50 @@
+media:
+  input: src/images/uploads
+  output: /images/uploads
+
+content:
+  - name: writing
+    label: Writing
+    type: collection
+    path: src/writing
+    filename: "{primary}.md"
+    view:
+      fields: [title, kind, date]
+      primary: title
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: kind, label: "Type (story, essay, serial, poem...)", type: string }
+      - { name: date, label: Date, type: date }
+      - { name: excerpt, label: Short description, type: text }
+      - { name: body, label: Text, type: rich-text }
+
+  - name: art
+    label: Art
+    type: collection
+    path: src/art
+    filename: "{primary}.md"
+    view:
+      fields: [title, medium, year]
+      primary: title
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: image, label: Image, type: image }
+      - { name: medium, label: Medium (ink, gouache, digital...), type: string }
+      - { name: year, label: Year, type: number }
+      - { name: date, label: Date added, type: date }
+
+  - name: games
+    label: Games
+    type: collection
+    path: src/games
+    filename: "{primary}.md"
+    view:
+      fields: [title, date]
+      primary: title
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: blurb, label: Short description, type: text }
+      - { name: cover, label: Cover image, type: image }
+      - { name: play, label: "Playable link (https://... or /play/my-game/index.html)", type: string }
+      - { name: download, label: Download link (optional), type: string }
+      - { name: date, label: Date added, type: date }
