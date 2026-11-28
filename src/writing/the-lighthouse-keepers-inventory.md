@@ -1,9 +1,6 @@
 ---
-title: "The Lighthouse Keeper’s Inventory"
-kind: Short story
+title: Fuzzy the Dragon
+kind: Illustrated Children's book
 date: 2026-11-01
-excerpt: A sample opening. Replace it with your own first lines.
+excerpt: Fuzzy the Dragon was odd in two ways...
 ---
-This is placeholder text for a short story. Replace it with your own writing.
-
-Add as many paragraphs as you need. The reader window scrolls.
