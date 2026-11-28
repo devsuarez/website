@@ -1,7 +1,6 @@
 ---
-title: Salt, chapter one
+title: The Burrito Man
 kind: Serial
 date: 2026-09-01
-excerpt: A sample serial entry. New chapters appear at the top.
+excerpt: "In the not too distant future the world is overrun by mutant plants. "
 ---
-This is placeholder text for the first chapter of a serial.
