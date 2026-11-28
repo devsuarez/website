@@ -1,5 +1,5 @@
 ---
-title: Lantern Run
-blurb: A sample browser game. Paste the link to your playable game to run it here.
+title: OUST!
+blurb: online card shedding game
 date: 2026-11-01
 ---
