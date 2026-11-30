@@ -1,6 +1,7 @@
 media:
   input: src/images/uploads
   output: /images/uploads
+  rename: safe
 
 content:
   - name: writing
@@ -16,7 +17,7 @@ content:
       - { name: kind, label: "Type (story, essay, serial, poem...)", type: string }
       - { name: date, label: Date, type: date }
       - { name: excerpt, label: Short description, type: text }
-      - { name: body, label: Text, type: rich-text }
+      - { name: body, label: Text (use the image button to add pictures), type: rich-text, options: { format: markdown, path: src/images/uploads } }
 
   - name: art
     label: Art
@@ -48,3 +49,11 @@ content:
       - { name: play, label: "Playable link (https://... or /play/my-game/index.html)", type: string }
       - { name: download, label: Download link (optional), type: string }
       - { name: date, label: Date added, type: date }
+
+  - name: about
+    label: About (Etc. section)
+    type: file
+    path: src/_data/about.json
+    fields:
+      - { name: body, label: About text, type: rich-text, options: { format: html } }
+      - { name: email, label: Email for the "Email me" button (leave empty to hide it), type: string }
