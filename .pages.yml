@@ -50,8 +50,25 @@ content:
       - { name: download, label: Download link (optional), type: string }
       - { name: date, label: Date added, type: date }
 
+  - name: shop
+    label: Shop
+    type: collection
+    path: src/shop
+    filename: "{primary}.md"
+    view:
+      fields: [title, price, date]
+      primary: title
+    fields:
+      - { name: title, label: Product name, type: string, required: true }
+      - { name: image, label: Photo, type: image }
+      - { name: price, label: "Price (as shown, e.g. $25)", type: string }
+      - { name: blurb, label: Short description, type: text }
+      - { name: buy, label: "Buy link (https://... from Stripe, Shopify, Etsy, itch.io...). Leave empty to show Sold out", type: string }
+      - { name: button, label: "Button text (optional, default: Buy)", type: string }
+      - { name: date, label: "Date added (newest shows first)", type: date }
+
   - name: about
-    label: About (Etc. section)
+    label: About (bottom of page)
     type: file
     path: src/_data/about.json
     fields:
