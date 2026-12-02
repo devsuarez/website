@@ -4,6 +4,21 @@ media:
   rename: safe
 
 content:
+  - name: projects
+    label: Writing projects
+    type: collection
+    path: src/projects
+    filename: "{primary}.md"
+    view:
+      fields: [title, kind, date]
+      primary: title
+    fields:
+      - { name: title, label: "Project / category name", type: string, required: true }
+      - { name: kind, label: "Type (book, serial, poetry, essays...)", type: string }
+      - { name: description, label: Short description, type: text }
+      - { name: cover, label: Cover image (optional), type: image }
+      - { name: date, label: "Date (newest shows first on the home page)", type: date }
+
   - name: writing
     label: Writing
     type: collection
@@ -14,6 +29,8 @@ content:
       primary: title
     fields:
       - { name: title, label: Title, type: string, required: true }
+      - { name: project, label: "Project (leave empty for a standalone piece)", type: reference, options: { collection: projects, label: "{title}", search: title } }
+      - { name: order, label: "Order in project (1, 2, 3... optional; otherwise by date)", type: number }
       - { name: kind, label: "Type (story, essay, serial, poem...)", type: string }
       - { name: date, label: Date, type: date }
       - { name: excerpt, label: Short description, type: text }

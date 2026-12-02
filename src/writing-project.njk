@@ -1,0 +1,26 @@
+---
+layout: sub.njk
+pagination:
+  data: collections.projects
+  size: 1
+  alias: project
+permalink: "/writing/{{ project.fileSlug }}/"
+eleventyImport:
+  collections: ["writing", "projects"]
+eleventyComputed:
+  title: "{{ project.data.title | safe }}"
+---
+<a class="crumb" href="/#writing">← All writing</a>
+{% include "writing-heading.njk" %}
+<h1 class="ptitle">{{ project.data.title }}</h1>
+{% if project.data.kind %}<p class="meta">{{ project.data.kind }}</p>{% endif %}
+{% if project.data.cover %}<img class="cover" src="{{ project.data.cover }}" alt="{{ project.data.title }}">{% endif %}
+{% if project.data.description %}<p class="lede">{{ project.data.description }}</p>{% endif %}
+{% set pieces = collections.writing | piecesIn(project) %}
+<div class="list">
+{%- for p in pieces %}
+<a class="row" href="{{ p | pieceUrl(collections.projects) }}"><h3>{{ p.data.title }}</h3><small>{{ p | kindDate }}</small>{% if p.data.excerpt %}<p>{{ p.data.excerpt }}</p>{% endif %}</a>
+{%- else %}
+<p class="sub">No pieces in this project yet.</p>
+{%- endfor %}
+</div>

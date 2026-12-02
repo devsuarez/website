@@ -1,7 +1,7 @@
 ---
 permalink: /index.html
 eleventyImport:
-  collections: ["writing", "art", "games", "shop"]
+  collections: ["writing", "projects", "art", "games", "shop"]
 ---
 {% raw %}<!DOCTYPE html>
 <html lang="en">
@@ -13,81 +13,7 @@ eleventyImport:
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bungee&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--amber:#FFAA00;--black:#000;--white:#fff;--soft:#2b1a00;
---display:"Bungee","Impact","Arial Black",sans-serif;--text:"DM Sans","Helvetica Neue",Arial,sans-serif;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
-html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 60px);scroll-behavior:smooth;background:var(--amber)}
-*,*::before,*::after{box-sizing:border-box}
-body{margin:0;background:var(--amber);color:var(--black);font:1.1rem/1.6 var(--text);overflow-x:clip}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--amber);z-index:10}
-a{color:inherit}
-:focus-visible{outline:4px solid var(--black);outline-offset:4px}
-.wrap{max-width:720px;margin:0 auto;padding:0 24px}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--amber);border-bottom:5px solid var(--black)}
-header .wrap{display:flex;justify-content:center;flex-wrap:wrap;gap:2px 6px;padding-top:6px;padding-bottom:6px}
-header a{font:400 .8rem var(--display);text-decoration:none;padding:8px 10px;border-radius:999px}
-header a:hover{background:var(--black);color:var(--white)}
-.hero{padding:28px 16px 56px}
-.hero svg{display:block;width:min(100%,520px);height:auto;margin:0 auto;overflow:visible}
-.hero a{outline:none;cursor:pointer}
-.hero .c{transform-box:fill-box;transform-origin:center;transition:transform .15s}
-.hero a:hover .c,.hero a:focus-visible .c{transform:scale(1.04)}
-.hero a:focus-visible .c{filter:drop-shadow(0 0 3px #fff) drop-shadow(0 0 0 #000)}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-h2{margin:0 0 8px;font:400 1.8rem/1.1 var(--display)}
-h2.hw svg{display:block;height:clamp(1.9rem,8vw,2.8rem);width:auto;max-width:100%;color:var(--black)}
-.rule{height:11px;background:var(--black);border-radius:6px;max-width:600px;margin:0 auto}
-section{padding:56px max(24px,calc((100% - 672px)/2));border-top:5px solid var(--black)}
-#writing,#art{background:var(--white);color:var(--black)}
-#games{background:var(--amber);color:var(--black)}
-#art{background:var(--black);color:var(--white)}
-#art h2.hw svg{color:var(--white)}
-#art .sub{color:#d9d9d9}
-#art :focus-visible{outline-color:var(--white)}
-#art .piece{background:var(--black);border-color:var(--white);box-shadow:6px 6px 0 var(--white)}
-#art .piece span{border-top-color:var(--white);color:var(--white)}
-#art .piece em{color:#d9d9d9}
-.sub{color:var(--soft);margin:0 0 28px}
-h2.hw{margin-bottom:28px}
-.dlg img{max-width:100%}
-.list{border-top:3px solid var(--black)}
-.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;width:100%;text-align:left;background:none;border:0;border-bottom:3px solid var(--black);padding:20px 8px;color:inherit;font:inherit;cursor:pointer}
-.row:hover{background:var(--amber)}
-.row h3{font:400 1.25rem/1.25 var(--display);margin:0;overflow-wrap:anywhere}
-.row small{font:700 .9rem var(--text);align-self:center;white-space:nowrap}
-.row p{grid-column:1/-1;margin:0;color:var(--soft);overflow-wrap:anywhere}
-.gallery{columns:2 220px;column-gap:20px}
-.piece{break-inside:avoid;margin:0 0 20px;width:100%;display:block;padding:0;border:3px solid var(--black);border-radius:14px;overflow:hidden;background:var(--white);color:inherit;font:inherit;cursor:pointer;text-align:left;box-shadow:6px 6px 0 var(--black)}
-.piece svg,.piece img{display:block;width:100%;height:auto}
-.piece span{display:block;padding:10px 14px 12px;font-weight:700;border-top:3px solid var(--black)}
-.piece em{display:block;font-style:normal;font-weight:400;color:var(--soft)}
-.games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.game{background:var(--white);border:3px solid var(--black);border-radius:14px;overflow:hidden;box-shadow:6px 6px 0 var(--black)}
-.game svg,.game img{display:block;width:100%;height:auto}
-.game div{padding:12px 14px 14px;border-top:3px solid var(--black)}
-.game h3{font:400 1.05rem/1.2 var(--display);margin:0 0 4px}
-.game p{margin:0 0 12px;color:var(--soft);font-size:.9rem}
-.game .btn{font-size:.8rem;padding:7px 16px;margin:0 6px 6px 0}
-.game .btn.alt{margin-left:0}
-.btn{display:inline-block;font:400 1rem var(--display);background:var(--black);color:var(--white);border:3px solid var(--black);border-radius:999px;padding:10px 22px;cursor:pointer;text-decoration:none}
-.btn.alt{background:var(--white);color:var(--black);margin-left:8px}
-.about{padding-top:28px}.about p{max-width:56ch;margin:0 0 1em}
-.price{font:400 1rem var(--display);margin:0 0 6px}
-.btn.off{background:var(--white);color:var(--soft);border-color:var(--soft);cursor:default}
-.top{display:inline-block;margin-top:40px;font:400 .9rem var(--display)}
-footer{margin-top:0;padding:12px 0 32px;border-top:5px solid var(--black)}
-footer p{margin:18px 0 0;font-weight:500;font-size:.95rem}
-dialog{border:4px solid var(--black);border-radius:18px;padding:0;max-width:min(720px,94vw);width:100%;max-height:92vh;background:var(--white);color:var(--black);box-shadow:8px 8px 0 var(--black)}
-dialog::backdrop{background:rgba(0,0,0,.6)}
-.dlg{padding:26px 26px 30px;overflow:auto;max-height:92vh}
-.dlg p{max-width:60ch}
-
-.dlg svg,.dlg img{width:100%;height:auto;max-height:68vh;border:3px solid var(--black);border-radius:10px}
-.x{float:right;font:400 .85rem var(--display);background:var(--black);color:var(--white);border:0;border-radius:999px;padding:8px 16px;cursor:pointer}
-@media (max-width:480px){header .wrap{gap:0;padding-left:6px;padding-right:6px}header a{padding:8px 6px;font-size:.72rem}}
-@media (max-width:640px){.row{grid-template-columns:minmax(0,1fr)}.row small{white-space:normal;align-self:start}dialog{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;margin:0;border:0;border-radius:0;box-shadow:none}.dlg{max-height:100dvh;padding:0 18px 40px}.x{position:sticky;top:0;z-index:2;float:none;display:block;width:calc(100% + 36px);margin:0 -18px 20px;border-radius:0;padding:16px;font-size:1rem}}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-</style>
+{% endraw %}{% include "site.css" %}{% raw %}</style>
 </head>
 <body>
 <header><div class="wrap"><nav style="display:contents" aria-label="Main"><a href="#top">Home</a><a href="#writing">Writing</a><a href="#games">Games</a><a href="#art">Art</a><a href="#shop">Shop</a></nav></div></header>
@@ -102,13 +28,12 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 <section id="shop"><h2 class="hw"><svg viewBox="341.8 505.4 94.6 27.1" aria-hidden="true"><path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 357.718 507.857 L 355.154 512.641 C 354.212 511.757 353.213 511.315 352.157 511.315 C 351.58 511.315 351.105 511.445 350.73 511.704 C 350.355 511.964 350.168 512.295 350.168 512.699 C 350.168 513.448 350.513 514.102 351.206 514.658 C 351.897 515.215 353.3 516.061 355.413 517.195 C 356.124 517.578 356.719 517.953 357.2 518.319 C 357.679 518.683 358.136 519.13 358.569 519.658 C 359.0 520.187 359.323 520.816 359.534 521.546 C 359.746 522.276 359.85 523.112 359.85 524.053 C 359.85 524.515 359.783 525.023 359.65 525.581 C 359.515 526.138 359.246 526.777 358.842 527.497 C 358.439 528.217 357.929 528.866 357.315 529.442 C 356.7 530.019 355.845 530.509 354.75 530.912 C 353.655 531.315 352.425 531.517 351.061 531.517 C 348.16 531.517 345.393 530.537 342.762 528.578 L 345.932 524.053 C 347.449 525.571 349.092 526.33 350.859 526.33 C 351.647 526.33 352.282 526.123 352.761 525.711 C 353.242 525.297 353.481 524.755 353.481 524.082 C 353.481 523.909 353.467 523.75 353.438 523.607 C 353.409 523.463 353.357 523.318 353.281 523.174 C 353.204 523.03 353.131 522.905 353.064 522.799 C 352.997 522.693 352.877 522.574 352.704 522.44 C 352.531 522.305 352.396 522.199 352.301 522.122 C 352.205 522.045 352.036 521.94 351.796 521.805 C 351.556 521.67 351.373 521.566 351.249 521.489 C 351.124 521.412 350.898 521.287 350.571 521.114 C 350.244 520.941 350.005 520.816 349.851 520.739 C 349.025 520.278 348.304 519.831 347.689 519.399 C 347.074 518.967 346.455 518.428 345.831 517.785 C 345.206 517.142 344.726 516.397 344.389 515.551 C 344.053 514.706 343.885 513.784 343.885 512.785 C 343.885 511.017 344.567 509.514 345.932 508.275 C 347.295 507.035 349.207 506.416 351.666 506.416 C 352.877 506.416 354.044 506.556 355.168 506.833 C 356.292 507.112 357.142 507.454 357.718 507.857 Z"/><path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 373.997 506.733 L 383.915 506.733 L 383.915 530.941 L 373.997 530.941 L 373.997 523.204 L 369.016 523.204 L 369.016 530.941 L 362.963 530.941 L 362.963 506.733 L 369.016 506.733 L 369.016 515.35 L 373.997 515.35 Z"/><path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 400.716 506.416 C 404.309 506.416 407.297 507.656 409.679 510.133 C 412.061 512.612 413.252 515.571 413.252 519.01 C 413.252 522.469 411.979 525.417 409.434 527.858 C 406.888 530.297 403.829 531.517 400.255 531.517 C 396.72 531.517 393.714 530.278 391.235 527.8 C 388.756 525.321 387.517 522.344 387.517 518.866 C 387.517 517.233 387.834 515.667 388.468 514.168 C 389.102 512.67 389.981 511.344 391.105 510.191 C 392.229 509.038 393.627 508.121 395.298 507.439 C 396.969 506.757 398.776 506.416 400.716 506.416 Z"/><path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 427.057 506.733 C 429.42 506.733 431.394 507.612 432.98 509.37 C 434.564 511.128 435.366 513.082 435.385 515.234 C 435.385 516.675 435.117 517.977 434.579 519.14 C 434.041 520.302 433.334 521.239 432.46 521.949 C 431.586 522.66 430.626 523.203 429.579 523.578 C 428.532 523.952 427.47 524.14 426.394 524.14 L 423.138 524.14 L 423.138 530.941 L 416.855 530.941 L 416.855 506.733 Z M 425.472 518.808 C 426.413 518.808 427.249 518.457 427.979 517.756 C 428.71 517.055 429.074 516.244 429.074 515.321 C 429.074 514.552 428.853 513.904 428.411 513.376 C 427.969 512.848 427.504 512.492 427.013 512.309 C 426.524 512.127 426.048 512.035 425.588 512.035 L 423.109 512.035 L 423.109 518.808 Z"/></svg><span class="sr">Shop</span></h2><div class="games" id="shopGrid"></div>
 <a class="top" href="#top">Back to top</a></section>
 </main>
-<footer><div class="wrap"><div class="about">{% endraw %}{{ about.body | safe }}{% if about.email %}
-<p><a class="btn" href="mailto:{{ about.email }}">Email me</a></p>{% endif %}{% raw %}</div><p>© <span id="yr">2026</span> Devin Suarez. All work on this site is copyrighted unless stated otherwise.</p></div></footer>
+{% endraw %}{% include "footer.njk" %}{% raw %}
 
 <dialog id="dlg" aria-labelledby="dt"><div class="dlg" id="dbody"></div></dialog>
 
 <script>
-{% endraw %}const WRITING={{ collections.writing | writingJSON | safe }};
+{% endraw %}const WRITING={{ collections.projects | writingIndexJSON(collections.writing) | safe }};
 const ART={{ collections.art | artJSON | safe }};
 const GAMES={{ collections.games | gamesJSON | safe }};
 const SHOP={{ collections.shop | shopJSON | safe }};
@@ -130,15 +55,14 @@ function shut(){if(dlg.open)dlg.close();if(history.state&&history.state.dlg)hist
 window.addEventListener("popstate",()=>{if(dlg.open)dlg.close()});
 dlg.addEventListener("cancel",e=>{e.preventDefault();shut()});
 
-$("#writingList").innerHTML=WRITING.length?WRITING.map((w,i)=>`<button class="row" data-w="${i}"><h3>${esc(w.title)}</h3><small>${esc(w.kind)}${w.kind&&w.date?", ":""}${esc(w.date)}</small><p>${esc(w.excerpt)}</p></button>`).join(""):none;
+$("#writingList").innerHTML=WRITING.length?WRITING.map(w=>`<a class="row" href="${esc(w.url)}"><h3>${esc(w.title)}</h3><small>${esc(w.meta)}</small>${w.excerpt?`<p>${esc(w.excerpt)}</p>`:""}</a>`).join(""):none;
 $("#artGrid").innerHTML=ART.length?ART.map((a,i)=>`<button class="piece" data-a="${i}">${pic(a,400,ah(a))}<span>${esc(a.title)}<em>${esc(a.medium)}${a.medium&&a.year?", ":""}${esc(a.year)}</em></span></button>`).join(""):none;
 $("#gameGrid").innerHTML=GAMES.length?GAMES.map((g,i)=>`<article class="game">${pic(g,600,340)}<div><h3>${esc(g.title)}</h3><p>${esc(g.blurb)}</p>${okUrl(g.play)?`<a class="btn" href="${esc(g.play)}" target="_blank" rel="noopener">Play</a>`:""}${okUrl(g.dl)?`<a class="btn alt" href="${esc(g.dl)}">Download</a>`:""}</div></article>`).join(""):none;
 $("#shopGrid").innerHTML=SHOP.length?SHOP.map(p=>`<article class="game">${pic(p,600,600)}<div><h3>${esc(p.title)}</h3>${p.price?`<p class="price">${esc(p.price)}</p>`:""}${p.blurb?`<p>${esc(p.blurb)}</p>`:""}${okUrl(p.buy)?`<a class="btn" href="${esc(p.buy)}" target="_blank" rel="noopener">${esc(p.label||"Buy")}</a>`:`<span class="btn off">Sold out</span>`}</div></article>`).join(""):none;
 
 document.addEventListener("click",e=>{
-const w=e.target.closest("[data-w]"),a=e.target.closest("[data-a]");
-if(w){const p=WRITING[w.dataset.w];open(`<h2 id="dt">${esc(p.title)}</h2><p class="sub">${esc(p.kind)}${p.kind&&p.date?", ":""}${esc(p.date)}</p>`+p.body)}
-else if(a){const p=ART[a.dataset.a];open(`<h2 id="dt">${esc(p.title)}</h2><p class="sub">${esc(p.medium)}${p.medium&&p.year?", ":""}${esc(p.year)}</p>`+pic(p,400,ah(p)))}
+const a=e.target.closest("[data-a]");
+if(a){const p=ART[a.dataset.a];open(`<h2 id="dt">${esc(p.title)}</h2><p class="sub">${esc(p.medium)}${p.medium&&p.year?", ":""}${esc(p.year)}</p>`+pic(p,400,ah(p)))}
 else if(e.target===dlg)shut()});
 $("#yr").textContent=new Date().getFullYear();
 </script>

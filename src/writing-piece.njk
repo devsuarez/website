@@ -1,0 +1,24 @@
+---
+layout: sub.njk
+pagination:
+  data: collections.writing
+  size: 1
+  alias: piece
+permalink: "{{ piece | pieceUrl(collections.projects) }}"
+eleventyImport:
+  collections: ["writing", "projects"]
+eleventyComputed:
+  title: "{{ piece.data.title | safe }}"
+---
+{% set proj = piece | projectOf(collections.projects) %}
+{% if proj %}<a class="crumb" href="/writing/{{ proj.fileSlug }}/">← {{ proj.data.title }}</a>{% else %}<a class="crumb" href="/#writing">← All writing</a>{% endif %}
+<article>
+<h1 class="ptitle">{{ piece.data.title }}</h1>
+<p class="meta">{{ piece | kindDate }}</p>
+<div class="prose">{{ piece.templateContent | safe }}</div>
+</article>
+{% if proj %}{% set nb = piece | neighbors(collections.writing | piecesIn(proj)) %}
+{% if nb.prev or nb.next %}<nav class="pager" aria-label="More in {{ proj.data.title }}">
+{% if nb.prev %}<a class="prev" href="{{ nb.prev | pieceUrl(collections.projects) }}">← {{ nb.prev.data.title }}</a>{% endif %}
+{% if nb.next %}<a class="next" href="{{ nb.next | pieceUrl(collections.projects) }}">{{ nb.next.data.title }} →</a>{% endif %}
+</nav>{% endif %}{% endif %}
