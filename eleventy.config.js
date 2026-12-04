@@ -3,6 +3,9 @@ const path = require("path");
 module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/images": "images" });
   eleventyConfig.addPassthroughCopy({ "src/play": "play" });
+  for (const f of ["favicon.svg", "favicon.ico", "favicon-32.png", "apple-touch-icon.png"]) {
+    eleventyConfig.addPassthroughCopy({ [`src/${f}`]: f });
+  }
 
   const newest = (a, b) => b.date - a.date;
   for (const name of ["writing", "projects", "art", "games", "shop"]) {
