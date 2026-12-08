@@ -1,6 +1,7 @@
 ---
 title: Where Memories Hide
 project: src/projects/birth-death-all-the-life-beteween.md
+kind: poem
 date: 2026-12-08
 excerpt: |
   I want to give you wrinkles
