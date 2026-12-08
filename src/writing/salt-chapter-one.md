@@ -1,5 +1,6 @@
 ---
 title: The Burrito Man
+project: src/projects/the-burrito-man.md
 order: 1
 kind: Serial
 date: 2026-09-01
