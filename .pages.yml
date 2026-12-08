@@ -66,16 +66,14 @@ content:
       - { name: play, label: "Playable link (https://... or /play/my-game/index.html)", type: string }
       - { name: download, label: Download link (optional), type: string }
       - { name: date, label: Date added, type: date }
-  - name: oust
+   - name: oust
     label: Oust (game page)
     type: file
-    path: content/oust.md
+    path: data/oust.json
     fields:
       - name: title
-        label: Title
         type: string
       - name: tagline
-        label: Tagline
         type: string
       - name: buy_url
         label: Buy button link
@@ -83,9 +81,16 @@ content:
       - name: play_url
         label: Play online link
         type: string
-      - name: body
-        label: Game rules
-        type: rich-text
+      - name: rules
+        label: Rules
+        type: object
+        list: true
+        fields:
+          - name: heading
+            type: string
+          - name: text
+            label: Text (blank line starts a new paragraph)
+            type: text
         
   - name: shop
     label: Shop
