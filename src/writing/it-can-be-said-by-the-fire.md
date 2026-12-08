@@ -1,7 +1,6 @@
 ---
 title: It can be said by the fire
 project: src/projects/birth-death-all-the-life-beteween.md
-kind: poem
 date: 2026-12-04
 ---
 **We are brave with**
