@@ -1,7 +1,6 @@
 ---
 title: I am the wilds
 project: src/projects/birth-death-all-the-life-beteween.md
-kind: poem
 date: 2026-12-04
 ---
 **I am river** 
