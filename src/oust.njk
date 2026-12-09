@@ -1,1 +1,72 @@
+---
+permalink: /oust/index.html
+eleventyExcludeFromCollections: true
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ oust.title }} – Devin Suarez</title>
+<meta name="description" content="{{ oust.tagline }}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--amber:#FFAA00;--black:#000;--white:#fff;--soft:#2b1a00;
+--display:"Bungee","Impact","Arial Black",sans-serif;--text:"DM Sans","Helvetica Neue",Arial,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+html{background:var(--amber)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--amber);color:var(--black);font:1.1rem/1.6 var(--text)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--amber);z-index:10}
+a{color:inherit}
+:focus-visible{outline:4px solid var(--black);outline-offset:4px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--amber);border-bottom:5px solid var(--black)}
+header nav{display:flex;justify-content:center;flex-wrap:wrap;gap:2px 6px;padding:6px 24px;max-width:720px;margin:0 auto}
+header a{font:400 .8rem var(--display);text-decoration:none;padding:8px 10px;border-radius:999px}
+header a:hover{background:var(--black);color:var(--white)}
+main{max-width:720px;margin:0 auto;padding:48px 24px 64px}
+h1{font:400 clamp(3rem,16vw,6.5rem)/.95 var(--display);margin:0 0 12px}
+.tagline{font-size:1.3rem;max-width:34ch;margin:0 0 28px;color:var(--soft)}
+.actions{display:flex;flex-wrap:wrap;gap:14px;margin:0 0 48px}
+.btn{display:inline-block;font:400 1.15rem var(--display);background:var(--black);color:var(--white);border:3px solid var(--black);border-radius:999px;padding:14px 28px;text-decoration:none}
+.btn.alt{background:var(--white);color:var(--black)}
+.btn[aria-disabled="true"]{opacity:.45}
+h2{font:400 1.8rem/1.1 var(--display);margin:0 0 20px}
+.rules{display:grid;gap:22px}
+.rule{background:var(--white);border:3px solid var(--black);border-radius:14px;box-shadow:6px 6px 0 var(--black);padding:20px 22px 22px}
+.rule h3{font:400 1.3rem/1.2 var(--display);margin:0 0 8px}
+.rule p{margin:0 0 .8em;max-width:60ch}
+.rule p:last-child{margin-bottom:0}
+footer{border-top:5px solid var(--black);padding:12px 24px 32px}
+footer p{max-width:720px;margin:18px auto 0;font-weight:500;font-size:.95rem}
+</style>
+</head>
+<body>
+<header><nav aria-label="Main"><a href="/">Home</a><a href="/#writing">Writing</a><a href="/#games">Games</a><a href="/#art">Art</a><a href="/#etc">Etc.</a></nav></header>
 
+<main>
+<h1>{{ oust.title }}</h1>
+{% if oust.tagline %}<p class="tagline">{{ oust.tagline }}</p>{% endif %}
+<div class="actions">
+{% if oust.buy_url %}<a class="btn" href="{{ oust.buy_url }}">Buy the game</a>{% else %}<span class="btn" aria-disabled="true">Buy the game</span>{% endif %}
+{% if oust.play_url %}<a class="btn alt" href="{{ oust.play_url }}">Play online</a>{% else %}<span class="btn alt" aria-disabled="true">Play online</span>{% endif %}
+</div>
+<h2>How to play</h2>
+<div class="rules">
+{% for rule in oust.rules %}
+<section class="rule">
+{% if rule.heading %}<h3>{{ rule.heading }}</h3>{% endif %}
+{% for para in rule.paragraphs %}<p>{{ para }}</p>
+{% endfor %}</section>
+{% else %}
+<p>The rules are coming soon.</p>
+{% endfor %}
+</div>
+</main>
+
+<footer><p>© {{ "" | year }} Devin Suarez. All work on this site is copyrighted unless stated otherwise.</p></footer>
+</body>
+</html>
