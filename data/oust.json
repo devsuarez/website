@@ -1,0 +1,25 @@
+
+{
+  "title": "Oust",
+  "tagline": "Replace this with a one-line description of the game.",
+  "buy_url": "",
+  "play_url": "",
+  "rules": [
+    {
+      "heading": "What you need",
+      "text": "Replace this with the number of players, the deck or components, and how long a game takes."
+    },
+    {
+      "heading": "Setup",
+      "text": "Replace this with how to deal or lay out the cards before the first turn."
+    },
+    {
+      "heading": "On your turn",
+      "text": "Replace this with what a player does on a turn.\n\nSeparate paragraphs with a blank line."
+    },
+    {
+      "heading": "Winning",
+      "text": "Replace this with how the game ends and who wins."
+    }
+  ]
+}
