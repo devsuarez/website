@@ -70,7 +70,7 @@ content:
   - name: oust
     label: Oust (game page)
     type: file
-    path: data/oust.json
+    path: src/_data/oust.json
     fields:
       - name: title
         type: string
@@ -89,9 +89,10 @@ content:
         fields:
           - name: heading
             type: string
-          - name: text
-            label: Text (blank line starts a new paragraph)
+          - name: paragraphs
+            label: Paragraphs
             type: text
+            list: true
         
   - name: shop
     label: Shop
