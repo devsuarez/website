@@ -1,20 +1,119 @@
 {
   "title": "Oust!",
-  "tagline": "Become the Tyrant...don't get ousted!",
-  "buy_url": "https://www.thegamecrafter.com/games/oust",
+  "tagline": "Shed your cards. Seize the crown. Climb from Loser to Tyrant.",
+  "buy_url": "",
   "play_url": "https://oust-production.up.railway.app/",
   "rules": [
     {
-      "heading": "HOW TO PLAY",
+      "heading": "At a glance",
       "paragraphs": [
-        "2-5 Players\t5-10 Minutes\tAges 6+\n54 Cards \t4 Suites\tNumbers 3-15\t\t2 Wilds",
-        "OBJECTIVE\nBe the first to shed all your cards and become the Tyrant. The first player to be Tyrant three times is the winner!",
-        "SETUP\nShuffle and deal all cards evenly to each player. Some hands may have 1 extra card—this is okay! Flip the top card of each player’s hand face up. Players pick up and look at all their cards.\n In Round 1, everyone gets the hand in front of them. In future rounds the Loser chooses their hand first, then the Slum Lord, etc. the Tyrant chooses last",
-        "HOW TO PLAY\n- The player with the lowest face-up card starts the first game. (If it is a tie the tied players flip a second card: lowest starts)\n-In all future games the Loser will start\n- The starting player leads with any single card or matching set of cards (e.g. pair of 6s, triple 12s, etc.)\n- Play continues clockwise. Each player must play a higher card/set matching the quantity of the leading play, or pass if they cannot or choose not to play. (Players may pass and still play later in the same round)\n- The round ends when every player passes. Discard the stack.\n- The player who last played on the previous stack starts the next round.",
-        "GAME END\nThe first player to get rid of all their cards is the winner (Tyrant). Play continues until each player is out of cards.\n- First out: Tyrant\n- Second out: Viceroy \n- Second-to-last: Slum Lord\n- Last out/ Dethroned Tyrant: Loser",
-        "POWER SWAP\nBefore the next game:\n- The Loser gives their 2 highest cards to the Tyrant. The Tyrant gives back any 2 cards.\n- Slum Lord gives their single highest card to the Deputy. The Deputy gives back any card.\n- With 3 players only the Loser and Tyrant trade a single card. \n-With odd number of  players, the middle players do not trade\n*If the Tyrant does not maintain first place in the following game they become the Loser. *",
-        "SPECIAL CARDS\n3 Pink – Beats a Wild played by itself as a single\n7s – The next card(s) played must be lower than 7\n8s – Ends the round immediately, discard the stack\n10s – Discard 1 card face-down for each 10 played\nPink and Yellow 11s – Played together, beat any pair (even Wilds)\nWhite 13  – Played solo, allows you to give any card in your hand to any other player\nWild card- can be played alone or matched with any card/set.\n- Wilds do count as any number they are paired with including 7s, 8s, or 10s\n- Wilds do not count as a specific card like a Yellow or Pink 11 or the White 13\n- Max cards played is 4 (You cannot use Wilds to start a hand with a set of five or six)",
-        "SPECIAL COMBOS\nTriple 9s – Randomly take 1 card from any player, keep it or give it to anyone including the player you took it from.\nTriple 5s – Can be played as triple 5s or as a single \"15\"\nOPTIONAL ADVANCED RULES: LOCKS\nDeclare a LOCK to restrict the suit of cards played after. Once locked, all remaining cards played in the round must match the suit\nExample: Player 1 plays pink and yellow 5s, Player 2 plays pink and yellow 9s and calls “lock” requiring all future players to play a pink and yellow pair for that round.\n- Singles: Lock on the 3rd consecutive card of the same suit\n- Pairs or higher: Lock on the 2nd set with matching suit\n- Op-Locks: If cards played in a row are two alternate colors, you may call an Opposite Lock\nExample: Player 1 plays pink and yellow 5s and Player 2 plays white and black 9s and calls “opp lock”, Player 3 now has to play a pair higher that is pink and yellow, Player 4 would then need to play a pair that is black and white, alternating each time.\n*Wilds can be used to match a lock but cannot be used to start "
+        "2–8 players · the official Oust deck · play with friends on any device.",
+        "Goal: shed all your cards first to become Tyrant. First player to 3 crowns wins the match."
+      ]
+    },
+    {
+      "heading": "The card ladder",
+      "paragraphs": [
+        "3 (lowest) up to 15 (highest) in four colors — Pink, Yellow, White, Black — plus Wilds."
+      ]
+    },
+    {
+      "heading": "How a round plays",
+      "paragraphs": [
+        "The leader plays any single, pair, triple or quad (max 4).",
+        "Others must beat it with a higher set of the same size, or pass. Passing doesn’t lock you out of the round.",
+        "When everyone passes — or no one is able to play — the stack is discarded and the last player to play leads."
+      ]
+    },
+    {
+      "heading": "Pink 3 · Dragon Poison",
+      "paragraphs": [
+        "The only card that beats a lone Wild, and doing so ends the round (stack discarded, you lead)."
+      ]
+    },
+    {
+      "heading": "5s · Cloak & Dagger",
+      "paragraphs": [
+        "Every three 5s make one “15” — the highest card.",
+        "Combine them with real 15s (or more 5s) for a pair, triple or quad of 15s: 5+5+5 is a single 15, 5+5+5+15 is a pair, six 5s are a pair too."
+      ]
+    },
+    {
+      "heading": "Triple 6s · Immunity",
+      "paragraphs": [
+        "You ignore locks and opp-locks for the rest of the round (you can still call them)."
+      ]
+    },
+    {
+      "heading": "7s · Run Away!",
+      "paragraphs": [
+        "The next play must be lower than 7."
+      ]
+    },
+    {
+      "heading": "8s · Ablaze",
+      "paragraphs": [
+        "Burns the round instantly: stack discarded, you lead."
+      ]
+    },
+    {
+      "heading": "Triple 9s · Thievery",
+      "paragraphs": [
+        "You may steal a random card from any player, then keep it or pass it on.",
+        "Everyone hears who robbed whom — never which card."
+      ]
+    },
+    {
+      "heading": "10s · Smuggle",
+      "paragraphs": [
+        "Discard up to 1 card face-down per 10 played (or keep them all)."
+      ]
+    },
+    {
+      "heading": "Pink + Yellow 11s · The Mighty Pen",
+      "paragraphs": [
+        "The highest pair in the game: played together they beat any pair (even 15s and Wilds) and end the round."
+      ]
+    },
+    {
+      "heading": "White 13 · Et tu, Brute?",
+      "paragraphs": [
+        "Played solo: give any card in your hand to any player.",
+        "Everyone hears who gifted whom — never which card."
+      ]
+    },
+    {
+      "heading": "Wild",
+      "paragraphs": [
+        "Play alone (only the Pink 3 beats it, ending the round) or pair it with anything — it copies that number, including 7/8/10 powers.",
+        "It never counts as a Pink 3, Pink/Yellow 11, or White 13."
+      ]
+    },
+    {
+      "heading": "Between games",
+      "paragraphs": [
+        "Deal fresh hands with one card flipped. The Loser picks their hand first, the Tyrant last.",
+        "Then the Power Swap: the Loser surrenders their 2 best cards to the Tyrant face-down; the Tyrant picks their return cards before looking at what they got.",
+        "Slum Lord and Viceroy trade 1 the same way (2–3 player games trade just 1 card). The Loser leads.",
+        "Beware: a Tyrant who doesn’t win again is dethroned straight to Loser!"
+      ]
+    },
+    {
+      "heading": "Locks",
+      "paragraphs": [
+        "A lock only stands if the colour pattern has held for the whole round — every play since the stack began must fit it.",
+        "Play the 2nd matching set (pairs and up) or the 3rd matching single and you may call “LOCK”: the rest of the round must follow those colours.",
+        "“OPP-LOCK” is the same, but the round must have alternated between two fully opposite colour patterns (no shared colour) from its very first play; colours then keep alternating.",
+        "One off-pattern play anywhere in the round kills both options. Wilds can follow a lock but can never start one.",
+        "Locks are optional: whoever set up the game can switch them off in the lobby or between hands."
+      ]
+    },
+    {
+      "heading": "Playing online",
+      "paragraphs": [
+        "Turn timer (optional): the host can set a per-turn limit in seconds — run out and you pass automatically.",
+        "Playing bots: when every other seat is a bot, a Skip button plays out whatever isn’t your decision — a power swap you are not in, or the rest of a hand you have already gone out of.",
+        "Keyboard: Enter plays, Space or P passes, L arms a lock, F plays a set as 15s, S skips ahead, Esc clears your selection."
       ]
     }
   ]
