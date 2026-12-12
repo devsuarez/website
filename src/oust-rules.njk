@@ -1,0 +1,11 @@
+---
+permalink: /oust/oust-rules.txt
+eleventyExcludeFromCollections: true
+---
+{{ oust.title | upper | safe }} - RULES
+{{ oust.tagline | safe }}
+
+{% for rule in oust.rules %}{{ rule.heading | upper | safe }}
+{% for para in rule.paragraphs %}{{ para | safe }}
+{% endfor %}
+{% endfor %}devinsuarez.com/oust
