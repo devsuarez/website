@@ -21,7 +21,7 @@
       "paragraphs": [
         "Deal out all cards facedown to each player. Flip the top card of each hand (players look at their hand)- The player with the lowest top card leads the first round by playing any single, pair, triple, or quad (max 4) in the center ",
         "Play continues clockwise by playing a higher set of the same size, or passing. (You can pass and then play again the next time its your turn)",
-        "When everyone passes — or no one is able to play — the stack is discarded and the last player to play leads the next stack",
+        "When everyone passes — or no one is able to play — the stack is discarded and the last player to play leads the next round",
         "The first player to discard all their cards is the Tyrant! Keep playing until all players have discarded all their cards- Keep track of the order. \n1st= Tyrant\n2nd= Viceroy\n3rd= Slumlord\n4th= Loser\n(if playing with more than four players the middle players are just middle class)"
       ]
     },
@@ -40,20 +40,7 @@
     {
       "heading": "Pink 3 · Dragon Poison",
       "paragraphs": [
-        "The only card that beats a lone Wild, and doing so ends the round (stack discarded, you lead)."
-      ]
-    },
-    {
-      "heading": "5s · Cloak & Dagger",
-      "paragraphs": [
-        "Every three 5s make one “15” — the highest card.",
-        "Combine them with real 15s (or more 5s) for a pair, triple or quad of 15s: 5+5+5 is a single 15, 5+5+5+15 is a pair, six 5s are a pair too."
-      ]
-    },
-    {
-      "heading": "Triple 6s · Immunity",
-      "paragraphs": [
-        "You ignore locks and opp-locks for the rest of the round (you can still call them)."
+        "The only card that beats a single Wild, and doing so ends the round."
       ]
     },
     {
@@ -65,20 +52,32 @@
     {
       "heading": "8s · Ablaze",
       "paragraphs": [
-        "Burns the round instantly: stack discarded, you lead."
+        "Instantly ends the round- whoever played the 8 starts a new round"
       ]
     },
     {
       "heading": "Triple 9s · Thievery",
       "paragraphs": [
-        "You may steal a random card from any player, then keep it or pass it on.",
-        "Everyone hears who robbed whom — never which card."
+        "You may steal a random card from any player, then keep it or give it to any other player including the player you stole it from."
       ]
     },
     {
       "heading": "10s · Smuggle",
       "paragraphs": [
-        "Discard up to 1 card face-down per 10 played (or keep them all)."
+        "Discard 1 card for every 10 played (discard is optional)."
+      ]
+    },
+    {
+      "heading": "5s · Cloak & Dagger",
+      "paragraphs": [
+        "Three 5s make a single “15” — the highest card.",
+        "Combine them with real 15s (or more 5s) for a pair, triple or quad of 15s: 5+5+5 is a single 15, 5+5+5+15 is a pair, six 5s are a pair too."
+      ]
+    },
+    {
+      "heading": "Triple 6s · Immunity",
+      "paragraphs": [
+        "You ignore locks and opp-locks for the rest of the round (you can still call them)."
       ]
     },
     {
@@ -90,23 +89,22 @@
     {
       "heading": "White 13 · Et tu, Brute?",
       "paragraphs": [
-        "Played solo: give any card in your hand to any player.",
-        "Everyone hears who gifted whom — never which card."
+        "Only counts if played as a single: give any card in your hand to any player."
       ]
     },
     {
       "heading": "Wild",
       "paragraphs": [
-        "Play alone (only the Pink 3 beats it, ending the round) or pair it with anything — it copies that number, including 7/8/10 powers.",
-        "It never counts as a Pink 3, Pink/Yellow 11, or White 13."
+        "Play alone (only the Pink 3 beats it, ending the round) or pair it with anything — it copies that number, including the powers.",
+        "It never counts as a specific color (Pink 3, Yellow or Pink 11, White 13, etc.)"
       ]
     },
     {
       "heading": "Locks",
       "paragraphs": [
-        "A lock only stands if the color pattern has held for the whole round — every play since the stack began must fit it.",
-        "Play the 2nd matching set (pairs and up) or the 3rd matching single and you may call “LOCK”: the rest of the round must follow those colours.",
+        "Play the 2nd matching set (pairs and up) or the 3rd matching single and you may call “LOCK”: the rest of the round must follow those colors.",
         "“OPP-LOCK” is the same, but the round must have alternated between two fully opposite colour patterns (no shared colour) from its very first play; colours then keep alternating.",
+        "A lock only stands if the color pattern has held for the whole round — every play since the stack began must fit it.",
         "One off-pattern play anywhere in the round kills both options. Wilds can follow a lock but can never start one.",
         "Locks are optional: whoever set up the game can switch them off in the lobby or between hands."
       ]
