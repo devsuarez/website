@@ -1,5 +1,5 @@
 ---
-title: Birth, Death, & All The Life Beteween
+title: Birth, Death, & All The Life Between
 kind: Poetry & Short Stories
 description: A collection of poetry and short stories about the weighty beauty of life.
 date: 2026-12-01
