@@ -1,14 +1,13 @@
 {
   "title": "Oust!",
   "tagline": "Shed your cards. Seize the crown. Climb from Loser to Tyrant.",
-  "buy_url": "",
   "play_url": "https://oust-production.up.railway.app/",
   "rules": [
     {
       "heading": "At a glance",
       "paragraphs": [
-        "2–8 players · the official Oust deck · play with friends on any device.",
-        "Goal: shed all your cards first to become Tyrant. First player to 3 crowns wins the match."
+        "2–8 players ",
+        "Goal: shed all your cards first to become the Tyrant. First player to 3 crowns wins the match."
       ]
     },
     {
@@ -22,8 +21,21 @@
       "paragraphs": [
         "The leader plays any single, pair, triple or quad (max 4).",
         "Others must beat it with a higher set of the same size, or pass. Passing doesn’t lock you out of the round.",
-        "When everyone passes — or no one is able to play — the stack is discarded and the last player to play leads."
+        "When everyone passes — or no one is able to play — the stack is discarded and the last player to play leads the next stack",
+        "The first player to discard all their cards is the Tyrant! Keep playing until all players have discarded all their cards- Keep track of the order. \n1st= Tyrant\n2nd= Viceroy\n3rd= Slumlord\n4th= Loser\n(if playing with more than four players the middle players are just middle class)"
       ]
+    },
+    {
+      "heading": "Between games",
+      "paragraphs": [
+        "Deal fresh hands with one card flipped. The Loser picks their hand first, the Tyrant last.",
+        "Then the Power Swap: the Loser surrenders their 2 best cards to the Tyrant face-down; the Tyrant picks their return cards before looking at what they got.",
+        "Slum Lord and Viceroy trade 1 the same way (2–3 player games trade just 1 card). The Loser leads.",
+        "Beware: a Tyrant who doesn’t win again is dethroned straight to Loser!"
+      ]
+    },
+    {
+      "heading": "SPECIAL CARDS"
     },
     {
       "heading": "Pink 3 · Dragon Poison",
@@ -90,30 +102,13 @@
       ]
     },
     {
-      "heading": "Between games",
-      "paragraphs": [
-        "Deal fresh hands with one card flipped. The Loser picks their hand first, the Tyrant last.",
-        "Then the Power Swap: the Loser surrenders their 2 best cards to the Tyrant face-down; the Tyrant picks their return cards before looking at what they got.",
-        "Slum Lord and Viceroy trade 1 the same way (2–3 player games trade just 1 card). The Loser leads.",
-        "Beware: a Tyrant who doesn’t win again is dethroned straight to Loser!"
-      ]
-    },
-    {
       "heading": "Locks",
       "paragraphs": [
-        "A lock only stands if the colour pattern has held for the whole round — every play since the stack began must fit it.",
+        "A lock only stands if the color pattern has held for the whole round — every play since the stack began must fit it.",
         "Play the 2nd matching set (pairs and up) or the 3rd matching single and you may call “LOCK”: the rest of the round must follow those colours.",
         "“OPP-LOCK” is the same, but the round must have alternated between two fully opposite colour patterns (no shared colour) from its very first play; colours then keep alternating.",
         "One off-pattern play anywhere in the round kills both options. Wilds can follow a lock but can never start one.",
         "Locks are optional: whoever set up the game can switch them off in the lobby or between hands."
-      ]
-    },
-    {
-      "heading": "Playing online",
-      "paragraphs": [
-        "Turn timer (optional): the host can set a per-turn limit in seconds — run out and you pass automatically.",
-        "Playing bots: when every other seat is a bot, a Skip button plays out whatever isn’t your decision — a power swap you are not in, or the rest of a hand you have already gone out of.",
-        "Keyboard: Enter plays, Space or P passes, L arms a lock, F plays a set as 15s, S skips ahead, Esc clears your selection."
       ]
     }
   ]
